@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>画像文字起こし</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <script src="https://unpkg.com/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>画像文字起こしサイト</h1>
+
+    <input
+        type="file"
+        id="imageInput"
+        accept="image/*">
+
+    <div id="dropArea">
+        ここに画像をドラッグ＆ドロップ
+    </div>
+
+    <button id="ocrButton">
+        文字を抽出
+    </button>
+
+    <textarea
+        id="result"
+        placeholder="ここに結果が表示されます">
+    </textarea>
+
+    <button id="copyButton">
+        コピー
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
